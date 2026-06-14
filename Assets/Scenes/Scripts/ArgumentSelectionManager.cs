@@ -17,8 +17,7 @@ public class AugmentSelectionManager : MonoBehaviour
 
     private void Awake()
     {
-        augmentManager =
-            FindFirstObjectByType<PlayerAugmentManager>();
+        augmentManager = FindFirstObjectByType<PlayerAugmentManager>();
     }
 
     public void BeginSelection(int amount)
@@ -79,7 +78,7 @@ public class AugmentSelectionManager : MonoBehaviour
 
         Time.timeScale = 1f;
 
-        Debug.Log("선택 완료");
+        //Debug.Log("선택 완료");
     }
 
     List<AugmentData> GetRandomChoices(int count)
